@@ -53,15 +53,11 @@ process.
 Adjust these values in the notebook as needed. Processing time depends
 on video resolution, frame count, and the available runtime hardware.
 
-## Project Structure
+## Complete Project Notebook
 
-``` text
-CodeAlpha_Object_Detection_Tracking/
-├── CodeAlpha_Object_Detection_Tracking.ipynb
-├── README.md
-├── requirements.txt
-└── .gitignore
-```
+The complete executed notebook (500 MB) is available here:
+
+[Download Object Detection and Tracking Notebook]([(https://drive.google.com/file/d/1u9yPTIvrRo39f8bCZxpGayxRZMUYnPPZ/view?usp=drive_link))
 
 The notebook can generate an annotated video, `tracking_summary.json`,
 `frame_tracking_results.csv`, and a ZIP package when the relevant cells
