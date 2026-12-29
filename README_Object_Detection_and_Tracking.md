@@ -30,28 +30,6 @@ available tracking IDs and detection summaries.
 -   Gradio
 -   Google Colab
 
-## Run in Google Colab
-
-1.  Open `CodeAlpha_Object_Detection_Tracking.ipynb` in Google Colab.
-2.  Select **Runtime → Change runtime type** and choose a GPU if
-    available.
-3.  Run the installation and setup cells.
-4.  Run the model-loading and sample-image detection cells.
-5.  Upload a short video when prompted.
-6.  Run the video-processing cell and review the annotated output.
-7.  Launch the Gradio interface to process a video interactively.
-8.  Run the export cells to save the tracking summary and frame-level
-    results.
-
-## Configuration
-
-The notebook defines configurable detection settings, including: -
-Confidence threshold. - Intersection-over-Union (IoU) threshold. -
-Tracker configuration (`bytetrack.yaml`). - Maximum number of frames to
-process.
-
-Adjust these values in the notebook as needed. Processing time depends
-on video resolution, frame count, and the available runtime hardware.
 
 ## Complete Project Notebook
 
@@ -59,9 +37,7 @@ The complete executed notebook (500 MB) is available here:
 
 [Download Object Detection and Tracking Notebook]([(https://drive.google.com/file/d/1u9yPTIvrRo39f8bCZxpGayxRZMUYnPPZ/view?usp=drive_link))
 
-The notebook can generate an annotated video, `tracking_summary.json`,
-`frame_tracking_results.csv`, and a ZIP package when the relevant cells
-are executed.
+
 
 ## Important Notes and Limitations
 
